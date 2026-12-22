@@ -1,0 +1,64 @@
+schema_version: 4
+robot_hand: sharpa_wave
+method: "Wuji Adaptive Analytical + MANO Contact Guidance"
+
+
+optimizer: AdaptiveOptimizerAnalytical
+normalization_mode: native_robot_scale
+# Direct fit: MANO targets and the standard SharpaWave URDF both stay in metres.
+target_scale: 1.0
+norm_delta: 0.04
+lp_alpha: 1.0
+
+collision_weight: 0.0
+collision_margin_m: 0.001
+apply_filter: false
+contact_refine:
+  enabled: true
+
+  optimizer: chain_projection_mano_band_gauss_newton
+
+  repair_dense_depth_tolerance_m: 0.002
+  # Contact band [offset-gap, offset+gap] around the MANO region surface.
+  repair_contact_offset_m: 0.0
+  repair_contact_gap_m: 0.001
+  repair_root_translation_cap_m: 0.015
+  repair_root_rotation_cap_rad: 0.2617993877991494
+  repair_max_iterations: 40
+  # Trust region: predicted keypoint/anchor motion per Gauss-Newton step.
+  repair_step_cap_m: 0.006
+
+  repair_metric_anchor_weight_per_mm2: 1.0
+  repair_metric_root_translation_weight_per_mm2: 1.0
+  repair_metric_root_rotation_weight_per_deg2: 0.5
+  repair_metric_joint_weight_per_deg2: 0.05
+
+  source_hand_stage: 6
+
+  guidance_distance_m: 0.005
+  mano_fill_rings: 2
+  object_surface_points: 20000
+  object_surface_seed: 0
+  object_fill_neighbors: 12
+  object_fill_rings: 2
+  object_fill_max_distance_m: 0.006
+  object_fill_normal_cos: 0.5
+  object_min_component_points: 20
+  object_min_component_fraction: 0.05
+  min_mano_seed_vertices: 1
+  min_object_seed_points: 3
+  anchors_per_finger: 16
+  anchor_candidate_band_m: 0.005
+
+  surface_points: 4000
+  surface_seed: 0
+  contact_target_m: 0.001
+  contact_near_m: 0.002
+  contact_scale_m: 0.003
+  penetration_scale_m: 0.001
+  contact_weight: 200.0
+  penetration_weight: 20.0
+  prior_weight: 1.0
+  translation_scale_m: 0.005
+  rotation_scale_rad: 0.08726646259971647
+  joint_scale_rad: 0.17453292519943295

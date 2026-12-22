@@ -1,0 +1,388 @@
+{
+  "v01": {
+    "tool": "tool_138",
+    "objects": [
+      {"number": "tool_138", "name": "ruler", "role": "tool", "prompt_text": "ruler", "mass_kg": 0.03229233807061515},
+      {"number": "target_019", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.7233842992960874, "prompt_points_xy": [[1370, 965], [1498, 1127], [1160, 1113]]}
+    ]
+  },
+  "v02": {
+    "tool": "tool_093",
+    "objects": [
+      {"number": "tool_093", "name": "box", "role": "tool", "prompt_text": "box", "mass_kg": 0.25},
+      {"number": "target_020", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.35}
+    ]
+  },
+  "v03": {
+    "tool": "tool_118",
+    "objects": [
+      {"number": "tool_118", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.7567399135351678},
+      {"number": "target_158", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 0.2}
+    ]
+  },
+  "v04": {
+    "tool": "tool_061",
+    "objects": [
+      {"number": "tool_061", "name": "knife", "role": "tool", "prompt_text": "knife", "mass_kg": 0.06505489548572073},
+      {"number": "target_165", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.13212012446795898, "prompt_points_xy": [[1450, 1210], [1560, 1275], [1305, 1125]]}
+    ]
+  },
+  "v05": {
+    "tool": "tool_121",
+    "objects": [
+      {"number": "tool_121", "name": "box", "role": "tool", "prompt_text": "box", "mass_kg": 1.6314375757574575},
+      {"number": "target_187", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.2108381534738305}
+    ]
+  },
+  "v06": {
+    "tool": "tool_005",
+    "objects": [
+      {"number": "tool_005", "name": "plate", "role": "tool", "prompt_text": "tray", "mass_kg": 0.2207069882384348},
+      {"number": "target_146", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.11328417068338882}
+    ]
+  },
+  "v07": {
+    "tool": "tool_005",
+    "objects": [
+      {"number": "tool_005", "name": "plate", "role": "tool", "prompt_text": "plate", "mass_kg": 0.2207069882384348, "prompt_points_xy": [[716, 876], [894, 888]]},
+      {"number": "target_020", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.35, "prompt_points_xy": [[1107, 1160], [1292, 1200]]}
+    ]
+  },
+  "v08": {
+    "tool": "tool_090",
+    "objects": [
+      {"number": "tool_090", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.07593709000818881},
+      {"number": "target_161", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 0.26813143303325127}
+    ]
+  },
+  "v09": {
+    "tool": "tool_001",
+    "objects": [
+      {"number": "tool_001", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.14271768964597153},
+      {"number": "target_189", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.40253572748634}
+    ]
+  },
+  "v10": {
+    "tool": "tool_001",
+    "objects": [
+      {"number": "tool_001", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.14271768964597153},
+      {"number": "target_180", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.04700842918891463}
+    ]
+  },
+  "v11": {
+    "tool": "tool_191",
+    "objects": [
+      {"number": "tool_191", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.15139877443682997},
+      {"number": "target_193", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.0842122031961554}
+    ]
+  },
+  "v12": {
+    "tool": "tool_031",
+    "objects": [
+      {"number": "tool_031", "name": "roller", "role": "tool", "prompt_text": "roller", "mass_kg": 0.204708041508132},
+      {"number": "target_049", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 1.395401356141034}
+    ]
+  },
+  "cup": {
+    "tool": "tool_099",
+    "objects": [
+      {"number": "tool_099", "name": "cup", "role": "tool", "prompt_text": "cup", "mass_kg": 0.10698204438404753, "prompt_points_xy": [[1007, 789], [984, 741]]},
+      {"number": "target_022", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.23512083812355627}
+    ]
+  },
+  "v14": {
+    "tool": "tool_032",
+    "objects": [
+      {"number": "tool_032", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.09},
+      {"number": "target_084", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 1.1}
+    ]
+  },
+  "v15": {
+    "tool": "tool_170",
+    "objects": [
+      {"number": "tool_170", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.10981585918582143, "prompt_points_xy": [[625, 1012], [633, 892], [542, 1047]]},
+      {"number": "target_020", "name": "plate", "role": "object", "prompt_text": "tray", "mass_kg": 0.35}
+    ]
+  },
+  "v16": {
+    "tool": "tool_020",
+    "objects": [
+      {"number": "tool_020", "name": "plate", "role": "tool", "prompt_text": "plate", "mass_kg": 0.10760913303143657},
+      {"number": "target_146", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.11328417068338882}
+    ]
+  },
+  "v17": {
+    "tool": "tool_020",
+    "objects": [
+      {"number": "tool_020", "name": "plate", "role": "tool", "prompt_text": "plate", "mass_kg": 0.10760913303143657},
+      {"number": "target_093", "name": "box", "role": "object", "prompt_text": "box", "mass_kg": 0.25}
+    ]
+  },
+  "v18": {
+    "tool": "tool_020",
+    "objects": [
+      {"number": "tool_020", "name": "plate", "role": "tool", "prompt_text": "plate", "mass_kg": 0.10760913303143657, "prompt_points_xy": [[756, 889], [876, 910]]},
+      {"number": "target_005", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.5, "prompt_points_xy": [[1162, 1142], [1362, 1189]]}
+    ]
+  },
+  "v19": {
+    "tool": "tool_036",
+    "objects": [
+      {"number": "tool_036", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.077362306077611},
+      {"number": "target_049", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 1.395401356141034}
+    ]
+  },
+  "v20": {
+    "tool": "tool_071",
+    "objects": [
+      {"number": "tool_071", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.17936513290406048},
+      {"number": "target_136", "name": "box", "role": "object", "prompt_text": "box", "mass_kg": 1.7840213595695604}
+    ]
+  },
+  "v21": {
+    "tool": "tool_023",
+    "objects": [
+      {"number": "tool_023", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.059149072500606935},
+      {"number": "target_098", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.0745671740570975, "prompt_points_xy": [[1232, 1080], [1158, 1090]]}
+    ]
+  },
+  "v23": {
+    "tool": "tool_203",
+    "objects": [
+      {"number": "tool_203", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.14879789096709156, "prompt_points_xy": [[716, 1067], [729, 959]]},
+      {"number": "target_214", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 0.860849849239057, "prompt_points_xy": [[1296, 1123], [1504, 1091], [1251, 953]]}
+    ]
+  },
+  "v24": {
+    "tool": "tool_098",
+    "objects": [
+      {"number": "tool_098", "name": "cup", "role": "tool", "prompt_text": "cup", "mass_kg": 0.0745671740570975, "prompt_points_xy": [[837, 876], [797, 849]]},
+      {"number": "target_023", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.25}
+    ]
+  },
+  "v25": {
+    "tool": "tool_193",
+    "objects": [
+      {"number": "tool_193", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.0842122031961554},
+      {"number": "target_194", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.06295081088329635}
+    ]
+  },
+  "v26": {
+    "tool": "tool_203",
+    "objects": [
+      {"number": "tool_203", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.14879789096709156},
+      {"number": "target_214", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 0.860849849239057}
+    ]
+  },
+  "v27": {
+    "tool": "tool_203",
+    "objects": [
+      {"number": "tool_203", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.14879789096709156},
+      {"number": "target_214", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 0.860849849239057}
+    ]
+  },
+  "v28": {
+    "tool": "tool_182",
+    "objects": [
+      {"number": "tool_182", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.04333591511674292},
+      {"number": "target_194", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.06295081088329635}
+    ]
+  },
+  "v29": {
+    "tool": "tool_034",
+    "objects": [
+      {"number": "tool_034", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.05},
+      {"number": "target_023", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.25}
+    ]
+  },
+  "v30": {
+    "tool": "tool_178",
+    "objects": [
+      {"number": "tool_178", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.06},
+      {"number": "target_146", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.11328417068338882, "prompt_points_xy": [[1273, 936], [1350, 979], [1187, 974]]}
+    ]
+  },
+  "v31": {
+    "tool": "tool_030",
+    "objects": [
+      {"number": "tool_030", "name": "kettle", "role": "tool", "prompt_text": "kettle", "mass_kg": 2.0},
+      {"number": "target_005", "name": "plate", "role": "object", "prompt_text": "tray", "mass_kg": 0.5}
+    ]
+  },
+  "v32": {
+    "tool": "tool_173",
+    "objects": [
+      {"number": "tool_173", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.1624629198953272},
+      {"number": "target_005", "name": "plate", "role": "object", "prompt_text": "tray", "mass_kg": 0.5}
+    ]
+  },
+  "v33": {
+    "tool": "tool_180",
+    "objects": [
+      {"number": "tool_180", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.04700842918891463},
+      {"number": "target_187", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.2108381534738305}
+    ]
+  },
+  "v34": {
+    "tool": "tool_103",
+    "objects": [
+      {"number": "tool_103", "name": "box", "role": "tool", "prompt_text": "box", "mass_kg": 0.3270783006569412, "prompt_points_xy": [[380, 1148], [270, 829], [572, 1145]]},
+      {"number": "target_165", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.13212012446795898, "prompt_points_xy": [[1166, 1120], [1324, 1148]]}
+    ]
+  },
+  "v35": {
+    "tool": "tool_103",
+    "objects": [
+      {"number": "tool_103", "name": "box", "role": "tool", "prompt_text": "box", "mass_kg": 0.3270783006569412, "prompt_points_xy": [[442, 1165], [261, 847], [541, 1098]]},
+      {"number": "target_165", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.13212012446795898, "prompt_points_xy": [[1173, 1105], [1355, 1170]]}
+    ]
+  },
+  "v36": {
+    "tool": "S10001",
+    "objects": [
+      {"number": "S10001", "name": "yellow mug", "role": "tool", "prompt_text": "yellow mug", "mass_kg": 0.3},
+      {"number": "O02@0017@00002", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.35},
+      {"number": "O02@0038@00001", "name": "scale", "role": "object", "prompt_text": "scale", "mass_kg": 0.5}
+    ]
+  },
+  "v37": {
+    "tool": "tool_033",
+    "objects": [
+      {"number": "tool_033", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.06159392268663229},
+      {"number": "target_019", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.7233842992960874, "prompt_points_xy": [[1553, 897], [1485, 1062], [1696, 1078]]}
+    ]
+  },
+  "v38": {
+    "tool": "C12001",
+    "objects": [
+      {"number": "C12001", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.3},
+      {"number": "O02@0038@00001", "name": "scale", "role": "object", "prompt_text": "scale", "mass_kg": 0.5},
+      {"number": "S10021", "name": "tall blue mug", "role": "object", "prompt_text": "tall blue mug", "mass_kg": 0.3}
+    ]
+  },
+  "v39": {
+    "tool": "tool_032",
+    "objects": [
+      {"number": "tool_032", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.09},
+      {"number": "target_189", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.40253572748634}
+    ]
+  },
+  "v40": {
+    "tool": "tool_145",
+    "objects": [
+      {"number": "tool_145", "name": "ruler", "role": "tool", "prompt_text": "ruler", "mass_kg": 0.058327594727377065},
+      {"number": "target_135", "name": "plate", "role": "object", "prompt_text": "tray", "mass_kg": 0.55}
+    ]
+  },
+  "v41": {
+    "tool": "tool_180",
+    "objects": [
+      {"number": "tool_180", "name": "bowl", "role": "tool", "prompt_text": "bowl", "mass_kg": 0.04700842918891463},
+      {"number": "target_168", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.542725369635551, "prompt_points_xy": [[784, 787], [853, 658]]}
+    ]
+  },
+  "v43": {
+    "tool": "tool_145",
+    "objects": [
+      {"number": "tool_145", "name": "ruler", "role": "tool", "prompt_text": "ruler", "mass_kg": 0.058327594727377065},
+      {"number": "target_158", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 0.2}
+    ]
+  },
+  "v44": {
+    "tool": "tool_032",
+    "objects": [
+      {"number": "tool_032", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.09},
+      {"number": "target_024", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.5}
+    ]
+  },
+  "ruler": {
+    "tool": "tool_055",
+    "objects": [
+      {"number": "tool_055", "name": "ruler", "role": "tool", "prompt_text": "ruler", "mass_kg": 0.015, "prompt_points_xy": [[704, 1054], [740, 1052], [777, 1026]]},
+      {"number": "target_008", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.22740290599415158}
+    ]
+  },
+  "v46": {
+    "tool": "tool_090",
+    "objects": [
+      {"number": "tool_090", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.07593709000818881},
+      {"number": "target_214", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 0.860849849239057}
+    ]
+  },
+  "v47": {
+    "tool": "tool_032",
+    "objects": [
+      {"number": "tool_032", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.09},
+      {"number": "target_024", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.5}
+    ]
+  },
+  "v48": {
+    "tool": "tool_182",
+    "objects": [
+      {"number": "tool_182", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.04333591511674292},
+      {"number": "target_190", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.07135977028326479}
+    ]
+  },
+  "v49": {
+    "tool": "O02@0030@00002",
+    "objects": [
+      {"number": "O02@0030@00002", "name": "spoon", "role": "tool", "prompt_text": "spoon", "mass_kg": 0.05, "prompt_points_xy": [[239, 288], [259, 289], [282, 291]]},
+      {"number": "C12001", "name": "bowl", "role": "object", "prompt_text": "bowl", "mass_kg": 0.3},
+      {"number": "O02@0026@00001", "name": "frying pan", "role": "object", "prompt_text": "frying pan", "mass_kg": 1.2}
+    ]
+  },
+  "v51": {
+    "tool": "O02@0011@00003",
+    "objects": [
+      {"number": "O02@0011@00003", "name": "beaker", "role": "tool", "prompt_text": "beaker", "mass_kg": 0.12, "prompt_points_xy": [[264, 201], [277, 219]]},
+      {"number": "O02@0201@00001", "name": "tripod", "role": "object", "prompt_text": "tripod", "mass_kg": 0.4, "prompt_points_xy": [[294, 224], [374, 222], [340, 166]]},
+      {"number": "O02@0205@00001", "name": "asbestos mesh", "role": "object", "prompt_text": "asbestos mesh", "mass_kg": 0.04, "prompt_points_xy": [[354, 161], [317, 160]]},
+      {"number": "O02@0206@00001", "name": "alcohol burner cap", "role": "object", "prompt_text": "alcohol burner cap", "mass_kg": 0.02, "prompt_points_xy": [[391, 261]]},
+      {"number": "O02@0206@00002", "name": "alcohol burner", "role": "object", "prompt_text": "alcohol burner", "mass_kg": 0.15, "prompt_points_xy": [[337, 233], [337, 211], [351, 239]]}
+    ]
+  },
+  "v52": {
+    "tool": "tool_055",
+    "objects": [
+      {"number": "tool_055", "name": "ruler", "role": "tool", "prompt_text": "ruler", "mass_kg": 0.015, "prompt_points_xy": [[710, 1045], [739, 1099], [779, 1018]]},
+      {"number": "target_008", "name": "cup", "role": "object", "prompt_text": "cup", "mass_kg": 0.22740290599415158}
+    ]
+  },
+  "v53": {
+    "tool": "tool_090",
+    "objects": [
+      {"number": "tool_090", "name": "spatula", "role": "tool", "prompt_text": "spatula", "mass_kg": 0.07593709000818881},
+      {"number": "target_214", "name": "pan", "role": "object", "prompt_text": "pan", "mass_kg": 0.860849849239057}
+    ]
+  },
+  "v54": {
+    "tool": "tool_178",
+    "objects": [
+      {"number": "tool_178", "name": "brush", "role": "tool", "prompt_text": "brush", "mass_kg": 0.06},
+      {"number": "target_075", "name": "teapot", "role": "object", "prompt_text": "teapot", "mass_kg": 0.0889502477276631}
+    ]
+  },
+  "donut": {
+    "tool": "O93001",
+    "objects": [
+      {"number": "O93001", "name": "donut", "role": "tool", "prompt_text": "donut", "mass_kg": 0.06},
+      {"number": "O02@0017@00001", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.35},
+      {"number": "O02@0017@00002", "name": "plate", "role": "object", "prompt_text": "plate", "mass_kg": 0.35},
+      {"number": "O02@0038@00001", "name": "scale", "role": "object", "prompt_text": "scale", "mass_kg": 0.5, "prompt_points_xy": [[375, 237], [398, 239]]}
+    ]
+  },
+  "v56": {
+    "tool": "tool_061",
+    "objects": [
+      {"number": "tool_061", "name": "knife", "role": "tool", "prompt_text": "knife", "mass_kg": 0.06505489548572073},
+      {"number": "target_125", "name": "plate", "role": "object", "prompt_text": "wooden tray", "mass_kg": 0.40132256644671727}
+    ]
+  },
+  "v59": {
+    "tool": "O02@0081@00001",
+    "objects": [
+      {"number": "O02@0081@00001", "name": "flower", "role": "tool", "prompt_text": "flower", "mass_kg": 0.03, "prompt_points_xy": [[124, 316], [139, 270], [145, 248]]},
+      {"number": "O02@0080@00001", "name": "vase", "role": "object", "prompt_text": "vase", "mass_kg": 0.5}
+    ]
+  }
+}

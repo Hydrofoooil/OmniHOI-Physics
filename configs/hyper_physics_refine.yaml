@@ -1,0 +1,11 @@
+schema_version: 1
+fps: 30.0
+object_mass: 0.02
+contact_distance_m: 0.005
+shadow_config: configs/shadow.toml
+collision_cache: data/.cache/physics/coacd
+seed: 0
+iterations: 30
+population: 16
+overrides:
+  - keyframe_interval=5

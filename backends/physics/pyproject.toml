@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "omnihoi-physics"
+version = "0.1.0"
+description = "Physics-in-the-loop trajectory refinement for OmniHOI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "cma>=4.4,<5",
+  "coacd>=1.0.9,<2",
+  "mujoco>=3.3,<4",
+  "numpy>=2.0,<3",
+  "pyyaml>=6.0,<7",
+  "scipy>=1.14,<2",
+  "trimesh>=4.4,<5",
+]
+
+[project.scripts]
+omnihoi-physics = "omnihoi_physics.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/omnihoi_physics"]

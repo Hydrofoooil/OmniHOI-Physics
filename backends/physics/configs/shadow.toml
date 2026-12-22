@@ -1,0 +1,99 @@
+keyframe_interval = 5
+
+[scene]
+collision_decomposition = "coacd"
+coacd_threshold_m = 0.002  # 2 mm (5 mm filled handles/thin parts; 0.5 mm took 15-60 min per 100k-face object)
+coacd_max_hulls = 32
+hand_collision_geometry = "visual_mesh_coacd"
+hand_coacd_threshold_m = 0.0005
+hand_coacd_max_hulls = 32
+
+[observation]
+position_data_scale_m = 0.002
+rotation_data_scale_rad = 0.05235987755982988
+linear_acceleration_scale_m_s2 = 4.0
+angular_acceleration_scale_rad_s2 = 30.0
+joint_data_scale_rad = 0.05235987755982988
+joint_acceleration_scale_rad_s2 = 30.0
+maximum_evaluations = 200
+
+[simulation]
+# 1/240 s. the weld time constant is set
+# explicitly to the refsafe floor 2*timestep = 8.33 ms (a 0.6 m/s wrist lags ~5-8 mm).
+timestep = 0.004166666666666667
+solver_iterations = 10
+noslip_iterations = 10
+contact_solimp = [0.9, 0.99, 0.001]
+contact_solref = [0.003, 1.0]
+friction = [1.0, 0.01, 0.0002]
+friction_impedance_ratio = 10.0
+contact_margin = 0.001
+table_height_offset = 0.0
+object_convex_parts = 1
+weld_solimp = [0.99, 0.999, 0.001]
+weld_solref = [0.00833, 1.0]
+position_kp = 500.0
+position_kv = 3.0
+joint_armature = 0.001
+intermediate_body_mass = 1.0e-5
+intermediate_body_inertia = 1.0e-7
+
+[loss]
+object_position = 10.0
+object_rotation = 2.0
+object_position_max = 0.0
+object_rotation_max = 0.0
+object_velocity = 1.0
+symmetry_aware_rotation = false
+relative_object_position = 0.0
+relative_object_rotation = 0.0
+hand_root_position = 1.0
+hand_root_rotation = 0.5
+hand_joint = 1.0
+contact = 0.0
+actual_contact = 0.0
+motion_contact = 10.0
+motion_proximity = 10.0
+penetration = 20.0
+control_smoothness = 0.1
+hand_velocity = 0.001
+actuator_effort = 0.001
+object_position_scale_m = 0.03
+object_rotation_scale_rad = 0.5235987755982988
+object_position_max_tolerance_m = 0.03
+object_rotation_max_tolerance_rad = 0.5235987755982988
+object_linear_velocity_scale_m_s = 0.5
+object_angular_velocity_scale_rad_s = 2.0
+hand_root_position_scale_m = 0.03
+hand_root_rotation_scale_rad = 0.5235987755982988
+hand_joint_scale_rad = 0.3490658503988659
+contact_distance_scale_m = 0.01
+penetration_tolerance_m = 0.005
+penetration_scale_m = 0.002
+actuator_delta_scale_rad = 0.3490658503988659
+motion_contact_linear_speed_m_s = 0.02
+motion_contact_angular_speed_rad_s = 0.2
+motion_contact_missing_tolerance = 0.2
+motion_proximity_scale_m = 0.02
+motion_proximity_max_m = 0.05
+
+[cma]
+sigma = 0.3
+population_size = 16
+max_iterations = 30
+actuator_residual_bound_rad = 0.6981317007977318
+root_rotation_bound_rad = 0.5235987755982988
+root_translation_bound_m = 0.10
+optimize_startup = true
+startup_root_stage = true
+startup_finger_stages = false
+window_contact_blocks = false
+window_root_pair_stage = false
+global_root_stage = false
+global_control_stage = false
+global_control_nodes = 3
+global_coordinate_stage = false
+global_coordinate_sweeps = 1
+initial_settle_steps = 0
+seed = 0
+failure_penalty = 1.0e12

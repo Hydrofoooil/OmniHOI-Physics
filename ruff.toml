@@ -1,0 +1,13 @@
+target-version = "py312"
+line-length = 108
+extend-exclude = [
+    "artifacts",
+    "backends",
+    "data",
+    "exports",
+    "logs",
+    "results",
+]
+
+[lint]
+select = ["E9", "F"]

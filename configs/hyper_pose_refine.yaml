@@ -1,0 +1,39 @@
+# Formal Stage 5: guarded-ROI Adam on theta/beta with the Stage 4 placement,
+# hand scale and global orientation frozen. It runs as the Stage 5 half of every
+# cycle of the coupled schedule in hyper_alternating_refine.yaml, which sets the
+# block length (steps_total / cosine_tail_from / unlock_Th_at are overridden per
+# block). Changes invalidate the coupled Stage 5 and Stage 6 formal outputs.
+
+refine:
+  steps_total: 200
+  cosine_tail_from: 200
+  lr_Th: 0.0
+  lr_theta: 0.002
+  lr_beta: 0.02
+  unlock_Th_at: 201
+  unlock_theta_at: 0
+  unlock_beta_at: 0
+  Th_rot_mode: locked
+
+  ord_scale_m: 0.005
+  ord_erode_px: 4
+  finger_min_pixels: 32
+
+  selfpen_sample_points: 2000
+  selfpen_seed: 0
+
+lambdas:
+  ord: 30.0
+  self_pen: 20.0
+  theta_init: 1.0
+  beta_reg: 10.0
+
+routing:
+  ord: {theta: 1.6666666666666667, beta: 1.0, T_h: 0.0}
+  self_pen: {theta: 1.0, beta: 0.0, T_h: 0.0}
+
+# Rendering crop: the mask/projection box grown by margin_px, aspect-preserving;
+# a hand within guard_px of the crop border is rerun on the full image.
+roi:
+  margin_px: 128
+  guard_px: 16

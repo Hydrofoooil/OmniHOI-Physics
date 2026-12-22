@@ -1,0 +1,31 @@
+# Real-video entry (omnihoi.real_video.run): 
+anchor:
+  hand_erode_frac: 0.025
+  hand_far_cut_m: 0.1
+crop:
+  margin_frac: 0.1
+  target_size: 512
+icp:
+  max_scale_drift: 0.3
+  object_weight_k: 2.4079456087
+  rounds: 3
+  trim_frac: 0.1
+object_sim3_fp:
+  scale_quantum: 0.005    # relative-scale mesh copies are shared at this granularity
+object_track:
+  # mask_video_track: first-frame grounding and re-anchoring of lost objects
+  prompt_points_per_object: 3
+  text_min_area_px: 200
+  reanchor_lost_area_frac: 0.3   # an object below this fraction of its median area counts as lost
+  reanchor_min_overlap: 0.5      # a re-found instance must overlap the last good mask this much
+  reanchor_max_other_iou: 0.3    # ... and not belong to another tracked object
+  reanchor_max_passes: 8
+  # pose_sim3_fp: FoundationPose registration
+  fp_max_pixels: 1600000    
+  register_iterations: 5
+  hand_dilate_px: 20         # dilated hand masks leave an object's visible-silhouette IoU
+targets:
+  hand_mask_box_dilate_frac: 0.15
+  wrist_cut:
+    margin_px: 0.0
+    min_conf: 0.5

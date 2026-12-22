@@ -1,0 +1,43 @@
+# Formal Stage 6: Adam on theta and the full 6-DoF T_h with beta, hand scale and
+# global orientation frozen. It runs as the Stage 6 half of every cycle of the
+# coupled schedule in hyper_alternating_refine.yaml, which sets the block length
+# (steps_total / cosine_tail_from / unlock_beta_at are overridden per block).
+# Distances are in units of the hand's index distal phalanx l (*_l keys).
+# Changes invalidate the coupled Stage 5 and Stage 6 formal outputs.
+
+refine:
+  steps_total: 200
+  cosine_tail_from: 170
+  lr_Th: 0.001
+  lr_theta: 0.001
+  lr_beta: 0.0
+  unlock_Th_at: 0
+  unlock_theta_at: 0
+  unlock_beta_at: 201
+  Th_rot_mode: free
+
+  selfpen_sample_points: 2000
+  selfpen_seed: 0
+  inter_hand_penetration: true
+
+  grasp_d0_l: 0.001
+  grasp_sigma_c_l: 0.5
+  grasp_sigma_p_l: 0.5
+  grasp_lambda_attract: 66.0
+  grasp_lambda_pen: 700000.0
+  grasp_area_softness_l: 0.05
+  object_surface_points: 20000
+  object_surface_seed: 0
+  contact_report_m: 0.005
+
+  sdf_voxel_m: 0.001
+  sdf_margin_m: 0.040
+
+lambdas:
+  grasp: 1.0
+  self_pen: 2000.0
+  theta_init: 0.25
+  Th_reg: 500.0
+
+routing:
+  total: {T_h: 1.0}

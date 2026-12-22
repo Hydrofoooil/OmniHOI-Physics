@@ -1,0 +1,31 @@
+# Formal coupled Stage 5↔Stage 6 schedule.
+# Every cycle runs one Stage 5 block (hyper_pose_refine.yaml) and then one Stage 6
+# block (hyper_grasp_refine.yaml); parameters carry over between blocks, both
+# stages' prior anchors stay fixed across cycles, and every block starts a fresh
+# Adam (no moment carry-over).
+schema_version: 2
+alternating:
+  cycles: 5
+  stage5_steps_per_cycle: 10
+  stage6_steps_per_cycle: 10
+
+# Stage 4 -> 5 interaction gate: a hand enters Stage 5/6 when its sampled
+# bidirectional hand-object surface distance is at most threshold_m; farther
+# hands keep their Stage 4 pose.
+interaction_gate:
+  threshold_m: 0.010
+
+# MANO-level finger-crossing repair: one minimal-displacement
+# projection of every gate-in hand before cycle 1 (anatomical finger hinges +
+# rigid placement as one vector, reprojected-vertex metric, anatomy guard),
+# then after every block a short projection of the fingers whose crossing label
+# got worse (one displacement budget per hand across both stages), reverting the
+# finger / hand to the block start.
+crossing_repair:
+  labels: [pass_through, tip_inside]
+  margin_mm: 2.0
+  cap_mean_vertex_mm: 15.0
+  lambda_3d_px2_per_mm2: 0.05
+  max_iterations: 15
+  block_guard_iterations: 2
+  block_guard_cap_mean_vertex_mm: 5.0

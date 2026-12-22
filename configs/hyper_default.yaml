@@ -1,0 +1,31 @@
+# Default parameters for stages 1-4.
+# Stages load this via omnihoi.config.load_hyper(); Stage 5/6 have their own hyper_pose_refine /
+# hyper_grasp_refine / hyper_alternating_refine.
+
+crop:
+  # Stage 3's dense point-sampling window = union(object bbox, YOLO hand
+  # boxes) + margin (a fraction of the union diagonal), fitted to target_size.
+  margin_frac: 0.10
+  target_size: 512
+
+targets:
+  hand_mask_box_dilate_frac: 0.15   
+
+  wrist_cut:
+    margin_px: 0.0     
+    min_conf: 0.5     
+
+anchor:
+
+  hand_erode_frac: 0.025            # target hand cloud: erode(M_h)
+  hand_far_cut_m: 0.10              # target hand cloud: drop points more than this BEHIND the cloud's own
+
+
+icp:
+  object_weight_k: 2.4079456087
+  rounds: 3
+  trim_frac: 0.1
+  max_scale_drift: 0.30           
+
+
+

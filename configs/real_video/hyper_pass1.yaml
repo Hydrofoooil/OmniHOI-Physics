@@ -1,0 +1,19 @@
+# Real-video entry (omnihoi.real_video.run), Stage 4 pass 1: the hand is registered to the RAW MoGe-3 map with
+# the unweighted fixed-pixel Sim3 (icp.object_weight_k 0; the objects are placeholders parked 50 m away), free
+# scale.  Its hand scales define the sequence unit (pose_sim3_fp.sequence_hand_units).
+anchor:
+  hand_erode_frac: 0.025
+  hand_far_cut_m: 0.1
+crop:
+  margin_frac: 0.1
+  target_size: 512
+icp:
+  max_scale_drift: 0.3
+  object_weight_k: 0.0
+  rounds: 3
+  trim_frac: 0.1
+targets:
+  hand_mask_box_dilate_frac: 0.15
+  wrist_cut:
+    margin_px: 0.0
+    min_conf: 0.5
